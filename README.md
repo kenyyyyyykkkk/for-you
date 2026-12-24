@@ -18,4 +18,10 @@ Works on phones and computers, supports keyboard input and pasting, and respects
 
 Upload `index.html`, `styles.css`, and `app.js` along with the browser-ready photos in `images/` and `music/Palayo.mp3` to any static website host. Keep the folder names and filenames unchanged. HEIC files do not need to be uploaded.
 
+### Vercel
+
+Import this GitHub repository into Vercel. The included `vercel.json` selects the Other framework preset, runs `npm run build`, and publishes the `dist` folder as a static website. No server function is needed. A push to the connected production branch triggers a new deployment.
+
+To build locally, run `npm run build`. Only the website files, the 24 browser-ready photos, and `music/Palayo.mp3` are copied into `dist`. The local preview server is kept outside the published output. GitHub Pages can still serve the existing files at the repository root.
+
 Edit the note directly in `index.html`, the colors at the top of `styles.css`, and the anniversary code at the top of `app.js`. The date is a playful puzzle in the page, not a private authentication system.
